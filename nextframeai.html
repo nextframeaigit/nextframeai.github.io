@@ -1,0 +1,221 @@
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nextframeai: AI automation for small businesses</title>
+<meta name="claude:search" content="A sample landing page for Nextframeai, an AI automation agency for small businesses. Visitors can step through an example enquiry workflow, read the services and process, and try a demo contact form. Black and tomato red design.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05080a;--ink:#f8fbff;--cyan:#20d9df;--cyan2:#69edf2;--gold:#ffcf72;--line:#1d8790;--card:#071014;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#000b0d;color:var(--ink);font:17px/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+body:before{display:none}
+.neon-background{position:fixed;inset:0;z-index:0;width:100%;height:100%;overflow:hidden;background:#000b0d;pointer-events:none}
+.neon-background svg{width:100%;height:100%;display:block}
+.wave-motion{animation:waveFlow 12s ease-in-out infinite alternate;transform-origin:center}
+.wave-motion-2{animation:waveFlow2 15s ease-in-out infinite alternate;transform-origin:center}
+.cyan-glow{filter:drop-shadow(0 0 5px #00ffe1) drop-shadow(0 0 12px #00cdbb)}
+.gold-glow{filter:drop-shadow(0 0 5px #ffbd45) drop-shadow(0 0 12px #ff9d00)}
+.particles{animation:particleGlow 6s ease-in-out infinite alternate}
+@keyframes waveFlow{0%{transform:translateY(-5px) scaleY(.98)}50%{transform:translateY(5px) scaleY(1.02)}100%{transform:translateY(-3px) scaleY(1)}}
+@keyframes waveFlow2{0%{transform:translateX(-5px) translateY(3px)}100%{transform:translateX(5px) translateY(-3px)}}
+@keyframes particleGlow{from{opacity:.45}to{opacity:.9}}
+nav,main.w,footer.w{position:relative;z-index:1}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+a{color:inherit}
+nav{box-sizing:border-box;position:sticky;top:0;z-index:1000;width:100%;max-width:none;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px clamp(20px,3vw,48px);gap:18px;background:rgba(5,8,10,.78);border-bottom:1px solid rgba(32,217,223,.12);backdrop-filter:blur(12px)}
+nav b{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:1.65rem;font-weight:700;letter-spacing:-.035em;line-height:1;color:var(--ink);text-transform:none}
+nav b::first-letter{color:var(--ink)}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;margin:40px 0 16px;max-width:14ch;color:var(--ink)}
+h2{font-size:2rem;line-height:1.15;margin:0 0 20px;color:var(--cyan)}
+h3{margin:0 0 4px}
+p{max-width:60ch}
+.btn{display:inline-block;background:var(--gold);color:#191400;border:0;border-radius:6px;padding:12px 20px;font:700 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer;box-shadow:0 0 22px rgba(255,207,114,.12)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.demo{background:rgba(5,8,10,.72);border:2px solid var(--cyan);border-radius:14px;padding:24px;margin:36px 0 0;box-shadow:0 0 32px rgba(32,217,223,.08)}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 18px}
+.f{border:2px solid rgba(32,217,223,.22);border-radius:8px;padding:14px;min-height:130px;opacity:.55}
+.f.on{border:2px solid var(--cyan);background:var(--cyan);color:#031719;opacity:1}
+.f.on h3{color:#031719}
+section{padding-top:64px}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:16px;border-top:1px solid rgba(32,217,223,.22);padding:18px 0}
+.row p,.row h3{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:18px;text-transform:uppercase;letter-spacing:.16em;font-size:.82rem;font-weight:700}
+.links a{text-decoration:none}
+.links a:hover{color:var(--cyan)}
+nav .links{justify-self:center}
+nav>.btn{justify-self:end;border:1px solid rgba(248,251,255,.24);background:rgba(5,8,10,.35);color:var(--ink);text-transform:uppercase;letter-spacing:.12em}
+main.w#home{max-width:none !important;padding:clamp(170px,24vh,230px) 20px 0}
+main.w#home{padding-top:clamp(145px,20vh,180px)}
+.hero-kicker{width:max-content;margin:0 auto 32px;border:1px solid rgba(255,207,114,.22);border-radius:999px;padding:7px 20px;color:#ffcf72;font-size:.78rem;letter-spacing:.35em;text-transform:uppercase}
+main.w#home>h1{width:100%;max-width:none !important;margin:0 auto 28px;text-align:center !important;font-family:Georgia,'Times New Roman',serif;font-size:clamp(4rem,8.7vw,7.5rem);font-weight:700;letter-spacing:.04em;line-height:.9;color:#fff4f2;text-shadow:0 0 28px rgba(255,99,71,.18)}
+main.w#home>p{text-align:center !important;margin:22px auto 0;max-width:680px;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(1.05rem,1.8vw,1.45rem);letter-spacing:.12em}
+.hero-actions{display:flex;justify-content:center;gap:18px;margin-top:38px}
+.hero-actions .btn{min-width:230px;text-align:center;text-transform:uppercase;letter-spacing:.12em}
+.hero-actions .secondary{background:rgba(5,8,10,.35);border:1px solid rgba(248,251,255,.22);color:var(--ink)}
+main>section{max-width:1040px;margin-left:auto;margin-right:auto;padding:64px 20px 0}
+@media(max-width:640px){nav{grid-template-columns:1fr auto;padding:12px 16px}nav .links{grid-column:1/-1;grid-row:2;justify-self:center}nav>.btn{grid-column:2;grid-row:1}}
+@media(max-width:640px){main.w#home{padding-top:145px}.hero-kicker{margin-bottom:24px;font-size:.62rem}main.w#home>h1{margin-top:0;font-size:clamp(3.1rem,16vw,5rem)}main.w#home>p{padding:0 12px}.hero-actions{flex-direction:column;padding:0 20px}}
+#sites .row button{justify-self:start;background:none;border:1px solid var(--line);border-radius:6px;color:var(--ink);cursor:pointer;padding:6px 12px}
+ol{padding-left:22px}
+details{border-top:1px solid rgba(32,217,223,.22);padding:14px 0}
+summary{cursor:pointer;font-weight:700}
+summary::marker{color:var(--cyan)}
+li{margin-bottom:10px}
+form{display:grid;gap:12px;max-width:460px}
+input,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:6px;background:rgba(7,16,20,.95);color:var(--ink);font:inherit}
+footer{margin-top:64px;border-top:1px solid rgba(32,217,223,.22);padding-top:20px;padding-bottom:30px}
+.founder-video-panel{display:none;position:relative;z-index:900;width:min(760px,calc(100% - 32px));margin:16px auto 0;padding:12px;background:rgba(5,8,10,.94);border:1px solid rgba(32,217,223,.55);border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+.founder-video-panel.open{display:block}
+.founder-video-panel video{display:block;width:100%;max-height:430px;border-radius:8px;background:#000}
+.founder-video-panel .close-video{position:absolute;top:-12px;right:-12px;width:32px;height:32px;border:1px solid var(--cyan);border-radius:50%;background:#05080a;color:var(--ink);font-size:18px;cursor:pointer}
+@media(max-width:640px){.strip,.row{grid-template-columns:1fr}.f{min-height:0}}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:24px}
+.team-member{text-align:center;padding:24px 16px;border-top:1px solid rgba(32,217,223,.22)}
+.team-member img{width:180px;height:180px;object-fit:cover;object-position:center top;border-radius:50%;border:3px solid var(--cyan);box-shadow:0 0 24px rgba(32,217,223,.22)}
+.team-member h3{margin-top:16px;color:var(--ink)}
+.team-member p{margin:4px auto 0;color:rgba(248,251,255,.72)}
+.founder-card{max-width:320px;margin:18px auto 30px;padding:28px 20px;text-align:center;border:1px solid rgba(32,217,223,.38);border-radius:14px;background:rgba(5,8,10,.72)}
+.founder-card img{width:200px;height:200px;object-fit:cover;object-position:center top;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 28px rgba(255,207,114,.18)}
+.founder-card h3{margin-top:16px;color:var(--ink)}
+.founder-card p{margin:4px auto 0;color:rgba(248,251,255,.72)}
+.team-grid.team-members{width:100%;margin:0 0 0 0;grid-template-columns:repeat(5,minmax(0,220px));gap:8px;justify-content:start}
+.team-grid.team-members .team-member{text-align:left}
+.team-grid.team-members .team-member img{display:block;margin-left:0}
+.team-grid.team-members .team-member h3,.team-grid.team-members .team-member p{margin-left:0;text-align:left}
+@media(max-width:640px){.team-grid.team-members{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="neon-background" aria-hidden="true">
+<svg viewBox="0 0 553 309" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="cyan" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00ffe5" stop-opacity=".08"/><stop offset="45%" stop-color="#00e8d5" stop-opacity=".35"/><stop offset="100%" stop-color="#00a99e" stop-opacity=".02"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffad26"/><stop offset="50%" stop-color="#ffe18b"/><stop offset="100%" stop-color="#ffad26"/></linearGradient>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#70fff0" opacity=".65"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="waveClip"><path d="M 0 175 C 75 115, 115 135, 180 151 C 250 172, 270 100, 340 120 C 410 140, 430 125, 475 70 C 510 35, 530 30, 553 25 L 553 190 C 490 210, 450 220, 380 215 C 300 205, 260 195, 210 185 C 140 165, 80 195, 0 270 Z"/></clipPath>
+</defs>
+<g class="wave-motion-2"><path d="M -30 100 Q 65 90 140 -15" fill="none" stroke="#00ffe1" stroke-width="3" opacity=".8" class="cyan-glow"/></g>
+<g class="wave-motion">
+<path d="M 0 175 C 75 115, 115 135, 180 151 C 250 172, 270 100, 340 120 C 410 140, 430 125, 475 70 C 510 35, 530 30, 553 25 L 553 190 C 490 210, 450 220, 380 215 C 300 205, 260 195, 210 185 C 140 165, 80 195, 0 270 Z" fill="url(#cyan)"/>
+<g clip-path="url(#waveClip)" class="particles"><rect width="553" height="309" fill="url(#dots)"/></g>
+<path d="M 0 175 C 75 115, 115 135, 180 151 C 250 172, 270 100, 340 120 C 410 140, 430 125, 475 70 C 510 35, 530 30, 553 25" fill="none" stroke="#00ffe5" stroke-width="2.5" class="cyan-glow"/>
+<path d="M 0 185 C 80 130, 120 150, 180 163 C 250 185, 275 120, 340 138 C 420 155, 440 140, 490 85" fill="none" stroke="#00bdb8" stroke-width="1.5" opacity=".5"/>
+</g>
+<g class="wave-motion-2"><path d="M -10 280 C 45 210, 85 165, 145 157 C 210 145, 245 175, 300 155 C 390 145, 440 155, 490 135 C 515 125, 535 112, 570 105" fill="none" stroke="url(#gold)" stroke-width="2.5" class="gold-glow"/></g>
+<g class="wave-motion"><path d="M 420 330 Q 450 265 570 245" fill="none" stroke="#00ffe1" stroke-width="3" opacity=".8" class="cyan-glow"/></g>
+</svg>
+</div>
+<nav><b>Nextframe<span style="color:var(--cyan)">ai</span></b><div class="links"><a href="#home">Home</a><a href="#about">Services</a><a href="#products">Portfolio</a><a href="#team">Team</a><a href="#contact">Contact</a></div><button class="btn" id="meetFounder" type="button">Meet Founder</button></nav>
+<section class="founder-video-panel" id="founderVideoPanel" aria-hidden="true">
+<button class="close-video" id="closeFounderVideo" type="button" aria-label="Close video">&times;</button>
+<video id="founderVideo" controls playsinline preload="metadata"><source src="intro.mp4" type="video/mp4"></video>
+</section>
+<main class="w" id="home">
+<div class="hero-kicker">Ultra-Cinematic AI Studio</div>
+<h1>NEXT FRAME AI</h1>
+<p>"Where Stories Ignite. Frames Come Alive."</p>
+<div class="hero-actions"><a class="btn" href="#products">Explore Work</a><a class="btn secondary" href="#team">Watch Founder Intro &#9654;</a></div>
+<section id="about">
+<h2>About us</h2>
+<p>Nextframeai helps small businesses use AI for everyday work. We start small, keep you in control and explain things in plain language.</p>
+</section>
+<section id="team">
+<h2>Our team</h2>
+<div class="founder-card"><img src="dev-vrat-pundhir.jpg" alt="Dev Vrat Pundhir"><h3>Dev Vrat Pundhir</h3><p>Founder &amp; CEO</p></div>
+<div class="team-grid team-members">
+<div class="team-member"><img src="vinay-yadav.jpeg?v=20261224" alt="Vinay Yadav"><h3>Vinay Yadav</h3><p>Team Member</p></div>
+<div class="team-member"><img src="vanshika-pundhir.jpeg" alt="Vanshika Pundhir"><h3>Vanshika Pundhir</h3><p>Team Member</p></div>
+<div class="team-member"><img src="renu.jpeg" alt="Renu"><h3>Renu</h3><p>Team Member</p></div>
+<div class="team-member"><img src="himanshu-mathur.jpeg" alt="Himanshu Mathur"><h3>Himanshu Mathur</h3><p>Team Member</p></div>
+<div class="team-member"><img src="vivek.png" alt="Vivek"><h3>Vivek</h3><p>Team Member</p></div>
+<div class="team-member"><img src="saurabh.jpeg?v=20261224" alt="Saurabh"><h3>Saurabh</h3><p>Team Member</p></div>
+<div class="team-member"><img src="neha-singh.jpeg?v=20261224" alt="Neha Singh"><h3>Neha Singh</h3><p>Team Member</p></div>
+<div class="team-member"><img src="naman-kumar.png?v=20261224" alt="Naman Kumar"><h3>Naman Kumar</h3><p>Team Member</p></div>
+</div>
+</section>
+<section id="products">
+<h2>Products</h2>
+<p>Websites from our group.</p>
+<div class="row"><h3>Fiction Flix</h3><p>Website link coming soon.</p></div>
+<div id="sites"></div>
+<details><summary>Add a group website</summary>
+<form id="add">
+<label>Website name<input id="sname" required></label>
+<label>Website link<input id="surl" type="url" placeholder="https://" pattern="https?://.+" required></label>
+<button class="btn">Add website</button>
+</form>
+</details>
+</section>
+<section>
+<h2>What we build</h2>
+<div class="row"><h3>Customer chat assistant</h3><p>Answers common questions on your website or WhatsApp and passes harder ones to you.</p></div>
+<div class="row"><h3>Workflow automation</h3><p>Moves data between forms, sheets and email without copy and paste.</p></div>
+<div class="row"><h3>Content support</h3><p>Drafts posts, product descriptions and replies for you to check.</p></div>
+</section>
+<section>
+<h2>How we work</h2>
+<ol><li>We talk about the task that eats most of your time.</li><li>We build a small pilot for that one task.</li><li>You test it, then we improve it and hand it over.</li></ol>
+</section>
+<section id="faq">
+<h2>Common questions</h2>
+<details><summary>Do I need technical knowledge?</summary><p>No. We set it up and show your team how to use it.</p></details>
+<details><summary>Will AI send messages without my approval?</summary><p>You decide. We suggest starting with approval switched on.</p></details>
+<details><summary>Where do we start?</summary><p>With one repeat task, built as a small pilot.</p></details>
+</section>
+<section id="contact">
+<h2>Tell us what slows you down</h2>
+<form id="form">
+<label>Your name<input required></label>
+<label>Email<input type="email" required></label>
+<label>The task you want help with<textarea rows="4" required></textarea></label>
+<button class="btn">Send enquiry</button>
+<p id="msg" role="status"></p>
+</form>
+</section>
+</main>
+<footer class="w">© 2026 Nextframeai. Sample landing page.</footer>
+<script>
+let sites=[];
+try{sites=JSON.parse(localStorage.getItem('sites'))||[]}catch(e){}
+function draw(){
+const box=document.getElementById('sites');box.textContent='';
+sites.forEach((s,n)=>{
+const row=document.createElement('div'),a=document.createElement('a'),b=document.createElement('button');
+row.className='row';a.textContent=s.name;a.href=s.url;a.target='_blank';a.rel='noopener';b.textContent='Remove';
+b.onclick=()=>{sites.splice(n,1);save()};
+row.append(a,b);box.append(row)});
+}
+function save(){try{localStorage.setItem('sites',JSON.stringify(sites))}catch(e){}draw()}
+document.getElementById('add').onsubmit=e=>{e.preventDefault();sites.push({name:sname.value,url:surl.value});e.target.reset();save()};
+draw();
+const frames=document.querySelectorAll('.f');let i=0;
+const nextButton=document.getElementById('next');
+if(nextButton){nextButton.onclick=()=>{frames[i].classList.remove('on');i=(i+1)%frames.length;frames[i].classList.add('on')}}
+const enquiryForm=document.getElementById('form');
+if(enquiryForm){enquiryForm.onsubmit=e=>{e.preventDefault();document.getElementById('msg').textContent='Demo only: your enquiry was not sent. Connect a form service before launch.'}};
+const meetFounder=document.getElementById('meetFounder');
+const founderVideoPanel=document.getElementById('founderVideoPanel');
+const founderVideo=document.getElementById('founderVideo');
+const closeFounderVideo=document.getElementById('closeFounderVideo');
+meetFounder.addEventListener('click',()=>{
+  founderVideoPanel.classList.toggle('open');
+  founderVideoPanel.setAttribute('aria-hidden',founderVideoPanel.classList.contains('open')?'false':'true');
+  if(founderVideoPanel.classList.contains('open')){
+    founderVideo.play().catch(()=>{});
+  }else{
+    founderVideo.pause();
+  }
+});
+closeFounderVideo.addEventListener('click',()=>{
+  founderVideo.pause();
+  founderVideo.currentTime=0;
+  founderVideoPanel.classList.remove('open');
+  founderVideoPanel.setAttribute('aria-hidden','true');
+});
+</script>
+</body>
+</html>
